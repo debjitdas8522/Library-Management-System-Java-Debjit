@@ -40,5 +40,5 @@ This project automates library operations such as **book cataloging, user regist
 
 ### 1. Clone this repository
 ```bash
-git clone https://github.com/debjit699971/Library-Management-System-Java-Debjit.git
+git clone https://github.com/debjitdas8522/Library-Management-System-Java-Debjit.git
 cd Library-Management-System-Java-Debjit
